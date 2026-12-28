@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>netstandard2.1</TargetFramework>
+		<Nullable>enable</Nullable>
+		<Version>1.0.4</Version>
+		<Company>Denomica Oy</Company>
+		<Authors>Mika Berglund</Authors>
+		<Description>Utilities that facilitate working with data in Azure Cosmos DB.</Description>
+		<Copyright>Copyright (c) 2025 Denomica Oy</Copyright>
+		<PackageProjectUrl>https://github.com/Denomica/Kodifox.Cosmos/wiki/Kodifox.Cosmos</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/Denomica/Kodifox.Cosmos</RepositoryUrl>
+		<PackageTags>Azure;Cosmos DB</PackageTags>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<GenerateDocumentationFile>True</GenerateDocumentationFile>
+		<Title>Kodifox.Cosmos</Title>
+		<RepositoryType>git</RepositoryType>
+		<PackageReadmeFile>readme.md</PackageReadmeFile>
+		<LangVersion>latest</LangVersion>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Azure.Identity" />
+		<PackageReference Include="Kodifox.Text.Json" />
+		<PackageReference Include="Microsoft.Azure.Cosmos" />
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+		<PackageReference Include="Microsoft.Extensions.Options" />
+	</ItemGroup>
+	
+	<ItemGroup>
+	  <None Update="readme.md">
+	    <Pack>True</Pack>
+	    <PackagePath>\</PackagePath>
+	  </None>
+	</ItemGroup>
+
+</Project>

@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+		<TargetFramework>netstandard2.1</TargetFramework>
+		<Nullable>enable</Nullable>
+		<Description>Model classes designed to be stored in a Cosmos DB container.</Description>
+		<Copyright>Copyright (c) 2025 Denomica Oy</Copyright>
+		<PackageProjectUrl>https://github.com/Denomica/Kodifox.Cosmos/wiki/Kodifox.Cosmos.Model</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/Denomica/Kodifox.Cosmos</RepositoryUrl>
+		<PackageReadmeFile>readme.md</PackageReadmeFile>
+		<PackageTags>Azure;Cosmos DB;Data Model</PackageTags>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<Version>1.0.1</Version>
+		<GenerateDocumentationFile>True</GenerateDocumentationFile>
+		<Title>Kodifox.Cosmos.Model</Title>
+		<Company>Denomica Oy</Company>
+		<Authors>Mika Berglund</Authors>
+		<RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.ComponentModel.Annotations" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="readme.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>
