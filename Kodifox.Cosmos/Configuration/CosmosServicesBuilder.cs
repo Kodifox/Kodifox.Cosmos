@@ -60,9 +60,9 @@ namespace Kodifox.Cosmos.Configuration
         /// <para>
         /// If the <see cref="CosmosConnectionOptions.ConnectionString"/> is is a valid <see cref="Uri"/>, or if the
         /// connection string does not contain an <c>AccountKey</c> property, then this method will create a <see cref="CosmosClient"/>
-        /// using a token credential. For this, you need to register an implementation of <see cref="ITokenCredentialProvider"/> in the 
+        /// using a token credential. For this, you need to register an implementation of the required token credential provider in the 
         /// service collection, which will be used to obtain the token credential for authentication. You can register a token credential 
-        /// provider using the <see cref="AddTokenCredentialProvider{TTokenCredentialProvider}()"/> method on this builder.
+        /// provider using this builder's token credential provider registration method.
         /// </para>
         /// </remarks>
         /// <param name="configureOptions">A delegate that configures the <see cref="CosmosConnectionOptions"/> using the provided <see

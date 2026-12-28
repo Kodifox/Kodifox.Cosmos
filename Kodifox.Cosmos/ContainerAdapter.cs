@@ -522,6 +522,10 @@ namespace Kodifox.Cosmos
         /// <exception cref="CosmosException">Thrown if the upsert operation fails with a non-success status code (outside the range 200-299).</exception>
         public async Task<ItemResponse<TItem>> UpsertItemAsync<TItem>(TItem item, PartitionKey? partitionKey = null, ItemRequestOptions? requestOptions = null)
         {
+            if (item is null)
+            {
+                throw new ArgumentNullException(nameof(item));
+            }
             var upserted = await this.Container.UpsertItemAsync<object>(item, partitionKey: partitionKey, requestOptions: requestOptions);
             if ((int)upserted.StatusCode < 200 || (int)upserted.StatusCode >= 300)
             {
@@ -540,7 +544,7 @@ namespace Kodifox.Cosmos
         private TItem Convert<TItem>(object source, Type? returnAs = null)
         {
             Type targetType = returnAs ?? typeof(TItem);
-            TItem resultItem;
+            TItem? resultItem;
 
             if(null == source)
             {
@@ -558,7 +562,7 @@ namespace Kodifox.Cosmos
 
                 try
                 {
-                    resultItem = (TItem)JsonSerializer.Deserialize(json, targetType, options: this.SerializationOptions);
+                    resultItem = (TItem?)JsonSerializer.Deserialize(json, targetType, options: this.SerializationOptions);
                 }
                 catch (Exception ex)
                 {
