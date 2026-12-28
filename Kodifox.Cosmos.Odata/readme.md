@@ -4,7 +4,7 @@ A library that exposes functionality for converting OData parameters into a [`Qu
 
 ## Documentation
 
-The documentation for this library is available on the [library wiki](https://github.com/Denomica/Kodifox.Cosmos/wiki).
+The documentation for this library is available on the [library wiki](https://github.com/Kodifox/Kodifox.Cosmos/wiki).
 
 ## Versions
 

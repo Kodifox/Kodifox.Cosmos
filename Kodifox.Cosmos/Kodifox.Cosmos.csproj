@@ -8,8 +8,8 @@
 		<Authors>Mika Berglund</Authors>
 		<Description>Utilities that facilitate working with data in Azure Cosmos DB.</Description>
 		<Copyright>Copyright (c) 2025 Denomica Oy</Copyright>
-		<PackageProjectUrl>https://github.com/Denomica/Kodifox.Cosmos/wiki/Kodifox.Cosmos</PackageProjectUrl>
-		<RepositoryUrl>https://github.com/Denomica/Kodifox.Cosmos</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/Kodifox/Kodifox.Cosmos/wiki/Kodifox.Cosmos</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/Kodifox/Kodifox.Cosmos</RepositoryUrl>
 		<PackageTags>Azure;Cosmos DB</PackageTags>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>

@@ -10,8 +10,8 @@
 		<Description>A library that exposes functionality for converting OData parameters into a QueryDefinition object for Cosmos DB.</Description>
 		<Copyright>Copyright (c) 2025 Denomica Oy</Copyright>
 		<RepositoryType>git</RepositoryType>
-		<RepositoryUrl>https://github.com/Denomica/Kodifox.Cosmos</RepositoryUrl>
-		<PackageProjectUrl>https://github.com/Denomica/Kodifox.Cosmos/wiki/Kodifox.Cosmos.Odata</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/Kodifox/Kodifox.Cosmos</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/Kodifox/Kodifox.Cosmos/wiki/Kodifox.Cosmos.Odata</PackageProjectUrl>
 		<PackageReadmeFile>readme.md</PackageReadmeFile>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>

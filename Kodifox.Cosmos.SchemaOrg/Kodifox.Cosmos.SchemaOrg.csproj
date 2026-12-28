@@ -8,8 +8,8 @@
 		<Copyright>Copyright (c) 2025 Denomica Oy</Copyright>
 		<Description>Provides model classes and functionality that facilitates storing JSON documents conforming to the Schema.org specification in Azure Cosmos DB.</Description>
 		<RepositoryType>git</RepositoryType>
-		<RepositoryUrl>https://github.com/Denomica/Kodifox.Cosmos</RepositoryUrl>
-		<PackageProjectUrl>https://github.com/Denomica/Kodifox.Cosmos/wiki/Kodifox.Cosmos.SchemaOrg</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/Kodifox/Kodifox.Cosmos</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/Kodifox/Kodifox.Cosmos/wiki/Kodifox.Cosmos.SchemaOrg</PackageProjectUrl>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
 		<Title>Kodifox.Cosmos.SchemaOrg</Title>
